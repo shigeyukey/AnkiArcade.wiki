@@ -1,5 +1,6 @@
 ## How to use
 
+[Home](https://github.com/shigeyukey/AnkiArcade/wiki)
 1. [AnkiArcade Themes](https://github.com/shigeyukey/AnkiArcade/wiki/01.-AnkiArcade-Themes)
 1. [Change Theme](https://github.com/shigeyukey/AnkiArcade/wiki/02.-Change-Theme)
 1. [Card status](https://github.com/shigeyukey/AnkiArcade/wiki/03.-Card-status)
