@@ -3,6 +3,13 @@
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/0bab36ed-c3af-48a4-8e1f-98381ddab773)
 
+1. [Anki Knights & Doragons (Lively)](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes/_edit#1-anki-knights--doragons-lively)
+1. [Little Ankimares (Mellow)](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes/_edit#2-little-ankimares-mellow)
+1. [CatGirl & Sushi (Pop)](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes#3-catgirl--sushi-pop)
+1. [Ambiebt Music (Calm)](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes#4-ambiebt-music-calm)
+1. [Study with Zombie (Horror)](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes#5-study-with-zombie-horror)
+
+
 ## 1. Anki Knights & Doragons (Lively)
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/6c751328-c2e9-4dcc-be4d-568b84c408ef)
