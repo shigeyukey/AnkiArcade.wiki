@@ -1,13 +1,9 @@
 
 # Pomodoro & Break Timer
 
-1. [Pomodoro Bar](#pomodoro-bar)
-1. [Break Timer](#break-timer)
-1. [Hide Anki](#hide-anki)
-
 <br>
 
-## Pomodoro Bar
+## 1. Pomodoro Bar
 
 The progress bar at the bottom is the Pomodoro timer. Click on a character to count 25 minutes.  
 
@@ -29,7 +25,7 @@ The character glows green while the Pomodoro Timer is active.
 
 <br>
 
-## Break Timer
+## 2. Break Timer
 
 Break timer can be activated from the menu bar. The default setting is 5 minutes.  
 
@@ -47,19 +43,19 @@ This break timer can be started in three different ways.
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/b9f7120d-9595-403d-8dfd-fe9b6cf3808b)  
 
-#### Start Break Timer - Pomodoro timer done  
+#### 1. Start Break Timer - Pomodoro timer done  
 The setting to start the break timer when the Pomodoro timer is done is located under the time set for the Pomodoro timer. The default setting is off.   
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/de6407e2-4689-4142-b0e2-c799f6bad00e)  
 
 
-#### Start Break Timer - Target number of cards done  
+#### 2. Start Break Timer - Target number of cards done  
 The setting to auto start the break timer when the target card count is done can be found in the advanced settings on the Card tab. Enable "Advanced" and then enable "Start break timer after target cards count is done". The default setting is OFF.  
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/5849b88b-0c84-4399-a209-ee21bd13d638)  
 
 <br>
 
-##  Hide Anki  
+##  3. Hide Anki  
 
 When the break timer is started, there is a function to auto hide Anki by put it into the taskbar. The default setting is OFF.  
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/21b12a73-b991-4d5b-adf2-922a9ecacff7)  
