@@ -5,7 +5,7 @@
 1. [Break Timer](#break-timer)
 1. [Hide Anki](#hide-anki)
 
-<br><br>
+<br>
 
 ## Pomodoro Bar
 
@@ -27,7 +27,7 @@ The character glows green while the Pomodoro Timer is active.
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/dfe848db-4d8a-476a-9640-f1eeed1b7673)  
 
-<br><br>
+<br>
 
 ## Break Timer
 
@@ -57,7 +57,7 @@ The setting to auto start the break timer when the target card count is done can
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/5849b88b-0c84-4399-a209-ee21bd13d638)  
 
-<br><br>
+<br>
 
 ##  Hide Anki  
 
