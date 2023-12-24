@@ -1,9 +1,4 @@
-
-# Pomodoro & Break Timer
-
-<br>
-
-## 1. Pomodoro Bar
+## 1. Pomodoro Timer
 
 The progress bar at the bottom is the Pomodoro timer. Click on a character to count 25 minutes.  
 
