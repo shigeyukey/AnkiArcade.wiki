@@ -5,6 +5,7 @@
 1. Top Bar
 1. Second Bar
 1. 10 sec count Bar
+1. Review or All Cards Mode
 
 <br>
 
@@ -15,21 +16,7 @@ This is the largest chunk of the review cards.
 When all are filled, all of today's review cards are complete.  
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/a278586e-96f0-453a-a576-14b4708b1e09)  
 
-### 2. Review or All Cards Mode  
-#### 2-1 Review Cards Mode
-By default, the progress bar advances only with review cards.  
-New or relearning cards will not advance even if you answer them correctly.  
-![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/490f6e9e-7fbe-4e31-aade-d6d3b9f60a51)  
 
-#### 2-2 All Cards Mode 
-Then, when all of today's review cards are done,  
- start counting all new cards and relearning cards.  
-![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/cbdaef63-9368-429c-97ae-92bdc0e749ee)  
-
-#### 2-3 Toggle Review or All Cards Mode  
-This function can be disabled by unchecking "Count only review cards at first".  
-
-![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/7a5adcf8-1f4b-4e81-aa4a-64b35bbde05b)  
 
 
 
@@ -74,7 +61,21 @@ If you turn it on in the settings, the number of seconds in the progress bar wil
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/9eedfb81-3f57-4e21-95ac-4995ac39e551)  
 
 
+## 4. Review or All Cards Mode  
+### 1. Review Cards Mode
+By default, the progress bar advances only with review cards.  
+New or relearning cards will not advance even if you answer them correctly.  
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/490f6e9e-7fbe-4e31-aade-d6d3b9f60a51)  
 
+### 2. All Cards Mode 
+Then, when all of today's review cards are done,  
+ start counting all new cards and relearning cards.  
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/cbdaef63-9368-429c-97ae-92bdc0e749ee)  
+
+### 2. Toggle Review or All Cards Mode  
+This function can be disabled by unchecking "Count only review cards at first".  
+
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/7a5adcf8-1f4b-4e81-aa4a-64b35bbde05b)  
 
 
 
