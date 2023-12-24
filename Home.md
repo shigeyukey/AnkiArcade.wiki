@@ -10,7 +10,4 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
  if you become a Patreon, you will get early access to Prototype.<br> ( It's not related to the official Anki)<br>
 
 
-## How To Use 
-1. [All Themes](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes)
-
 
