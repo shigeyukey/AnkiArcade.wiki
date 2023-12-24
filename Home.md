@@ -1,5 +1,5 @@
 
-# [ AnkiArcade How to use Wiki ]
+## [ AnkiArcade How to use Wiki ]
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/0bab36ed-c3af-48a4-8e1f-98381ddab773)
 
@@ -10,7 +10,7 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
  if you become a Patreon, you will get early access to Prototype.<br> ( It's not related to the official Anki)<br>
 
 
-**[ How To Use ]**
+## How To Use 
 1. [Themes](https://github.com/shigeyukey/AnkiArcade/wiki/%5B-Themes-%5D)
 
 
