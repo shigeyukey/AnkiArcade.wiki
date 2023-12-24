@@ -36,7 +36,7 @@ This break timer can be interrupted by right-clicking.
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/2a1196ec-82ff-4b7d-979f-d239d299c646)  
 
 
-##  Start Break Timer
+###  Start Break Timer
 This break timer can be started in three different ways.  
 1. Start from the menu bar. 
 1. When the Pomodoro timer is done.  
@@ -44,12 +44,12 @@ This break timer can be started in three different ways.
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/b9f7120d-9595-403d-8dfd-fe9b6cf3808b)  
 
-### Start Break Timer - Pomodoro timer done  
+#### Start Break Timer - Pomodoro timer done  
 The setting to start the break timer when the Pomodoro timer is done is located under the time set for the Pomodoro timer. The default setting is off.   
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/de6407e2-4689-4142-b0e2-c799f6bad00e)  
 
 
-### Start Break Timer - Target number of cards done  
+#### Start Break Timer - Target number of cards done  
 The setting to auto start the break timer when the target card count is done can be found in the advanced settings on the Card tab. Enable "Advanced" and then enable "Start break timer after target cards count is done". The default setting is OFF.  
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/5849b88b-0c84-4399-a209-ee21bd13d638)  
@@ -64,7 +64,7 @@ When the break timer is started, there is a function to auto hide Anki by put it
 There is a fade and fade out function when you hide Anki. But this function may not work outside of Windows. (I have tested it on Mac and Linux and it causes flickering.)  
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/8b61aee3-f2a2-41c6-ba7f-86678474b334)    
 
-## Hide Anki & Speed Focus Mode  
+### Hide Anki & Speed Focus Mode  
 If you use speed focus mode, there is a problem with the card auto advancing when you hide Anki. In this case, activate the setting to auto stop speed focus. This setting can be found in the Other tab, under Advanced.  
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/5e4067c9-b9f7-43ed-9e6c-370ad8bcaeec)  
 
