@@ -11,6 +11,6 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
 
 
 ## How To Use 
-1. [Themes](https://github.com/shigeyukey/AnkiArcade/wiki/%5B-Themes-%5D)
+1. [Themes](https://github.com/shigeyukey/AnkiArcade/wiki/All-Themes)
 
 
