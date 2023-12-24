@@ -8,14 +8,14 @@
 1. [Second Bar](#second-bar)
 1. [10 sec count Bar](##10-sec-count-bar)
 
-
+<br>
 
 ## Top Bar
 * This is the largest chunk of the review cards. When all are filled, all of today's review cards are complete.  
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/a278586e-96f0-453a-a576-14b4708b1e09)
 
 
-
+<br>
 
 ## Second Bar
 * Small chunk on each card. This chunk becomes the top progress bar chunk.  
@@ -38,6 +38,7 @@ The number of small chunk can be changed in settings.
 Small Chunk can be set to a maximum of 100. If the cards due today are 1300, and the small chunk is 100, the large chunk is 13.  
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/87a23986-e9e2-438a-8a4f-3a790edbcafc)
 
+<br>
 
 ## 10 sec count Bar
 
