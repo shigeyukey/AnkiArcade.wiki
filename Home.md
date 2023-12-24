@@ -8,6 +8,11 @@ if you become a Patreon, you will get early access to Prototype.(It's not relate
 
 * ### [ [ Latest Version ]  Download Page(Patreon)](https://www.patreon.com/posts/study-with-theme-95173784?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
+* Youtube
+    * [[  Anki Knights & Doragons ]](https://youtu.be/wYUzx3xKqq8)
+    * [[ CatGirl & Sushi ]](https://youtu.be/oX0IClAFTxA)
+    * [[ Little Ankimares & How to use ]](https://youtu.be/YvsdcOj6uxA)
+
 ## Update info
 
 When Anki is launched, it preloads, because zombie animations need to play smoothly.  
