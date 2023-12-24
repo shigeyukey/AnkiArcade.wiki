@@ -1,5 +1,5 @@
 
-## [ AnkiArcade ] How to use wiki
+## [ AnkiArcade ] How to use Wiki
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/0bab36ed-c3af-48a4-8e1f-98381ddab773)
 
 AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, and more.<br>
