@@ -8,6 +8,6 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
  if you become a Patreon, you will get early access to Prototype.<br>
 
 * [Patreon Page : Shigeyuki](https://www.patreon.com/Shigeyuki)
-* [Youtube](https://www.youtube.com/@shigeyuki5397)
+* [Youtube @shigeyuki5397](https://www.youtube.com/@shigeyuki5397)
 
 
