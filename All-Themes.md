@@ -1,5 +1,5 @@
 
-# [ AnkiArcade Themes ]
+# AnkiArcade Themes
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/0bab36ed-c3af-48a4-8e1f-98381ddab773)
 
