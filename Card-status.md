@@ -1,5 +1,5 @@
 
-# Card status 
+##  1. Card status 
 The material on the right side glows according to card status.
 
 1. **[ New card ]** Bright blue
@@ -10,7 +10,7 @@ The material on the right side glows according to card status.
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/fa140cfc-d787-4614-9711-09c4a12a869d)  
 
-### Line thickness 
+### 2. Line thickness 
 Line thickness can be adjusted in the settings.(0~10) If you set it to 0, it can be hidden.  
 
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/9f37ffc0-b08b-4dd6-8663-cf4c6927a52a)  
