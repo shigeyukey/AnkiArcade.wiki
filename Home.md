@@ -9,5 +9,6 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
 
 * [Patreon Page : Shigeyuki](https://www.patreon.com/Shigeyuki)
 * [Youtube @shigeyuki5397](https://www.youtube.com/@shigeyuki5397)
-
+* [Reddit : Shige-yuki](https://www.reddit.com/user/Shige-yuki)   
+* [AnkiForums : Shigeyuki](https://forums.ankiweb.net/u/shigeyuki/summary)   
 
