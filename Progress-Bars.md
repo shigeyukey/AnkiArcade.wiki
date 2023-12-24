@@ -12,7 +12,22 @@
 
 ## Top Bar
 * This is the largest chunk of the review cards. When all are filled, all of today's review cards are complete.  
-![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/a278586e-96f0-453a-a576-14b4708b1e09)
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/a278586e-96f0-453a-a576-14b4708b1e09)  
+
+* ### Review or All Cards Mode  
+* #### Review Cards Mode
+By default, the progress bar advances only with review cards. New or relearning cards will not advance even if you answer them correctly.  
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/490f6e9e-7fbe-4e31-aade-d6d3b9f60a51)  
+
+* ### All Cards Mode 
+Then, when all of today's review cards are done, start counting all new cards and relearning cards.  
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/cbdaef63-9368-429c-97ae-92bdc0e749ee)  
+
+* ### Toggle Review or All Cards Mode  
+This function can be disabled by unchecking "Count only review cards at first".  
+
+![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/7a5adcf8-1f4b-4e81-aa4a-64b35bbde05b)  
+
 
 
 <br>
