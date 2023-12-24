@@ -4,10 +4,10 @@
 ![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/47a96f15-11e5-49ed-a7d8-ce9b8d48401d)
 
 
-1. [Top Bar](#top_Bar)
-1. [Second Bar](#second_bar)
-1. [10 sec count Bar](#10_sec_count_bar)
-1. [Pomodoro Bar](#pomodoro_par)
+1. [Top Bar](#top-bar)
+1. [Second Bar](#second-bar)
+1. [10 sec count Bar](##10-sec-count-bar)
+1. [Pomodoro Bar](#pomodoro-bar)
 
 
 
