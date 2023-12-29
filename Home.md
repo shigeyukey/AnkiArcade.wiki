@@ -1,6 +1,7 @@
 
 ## [ AnkiArcade ] How to use Wiki
-![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/0bab36ed-c3af-48a4-8e1f-98381ddab773)
+
+![patreon_header_ankigame_addons_2 (2)](https://github.com/shigeyukey/AnkiArcade/assets/124401518/4dcc3e40-158d-4ccf-b1cf-5b97bdad0c4a)
 
 AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, and more.<br>
 This is a prototype add-on that I personally developed for the [open source flashcard app Anki.](https://apps.ankiweb.net/)<br>
