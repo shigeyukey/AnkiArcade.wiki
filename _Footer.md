@@ -8,5 +8,6 @@
 1. [Pomodoro & Break Timer](https://github.com/shigeyukey/AnkiArcade/wiki/05.-Pomodoro-&-Break-Timer)
 1. [Sound](https://github.com/shigeyukey/AnkiArcade/wiki/06.-Sound)
 1. [Other](https://github.com/shigeyukey/AnkiArcade/wiki/08.-Other)
+1. [Changelog](https://github.com/shigeyukey/AnkiArcade/wiki/09.-Changelog)
 1. [Credit](https://github.com/shigeyukey/AnkiArcade/wiki/98.-Credit)
 1. [Bug Report](https://github.com/shigeyukey/AnkiArcade/wiki/99.-Bug-Report)
