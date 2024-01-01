@@ -28,12 +28,6 @@ if you [become a Patreon](https://www.patreon.com/Shigeyuki), you will get early
 **[ AnkiArcade.1.5.3 ]** Discontinued due to a small bug on Mac.<br>
 
 
-When Anki is launched, it preloads, because zombie animations need to play smoothly.  
-It consumes about 1Gb of memory and the file size is about 110MB.   
-This add-on is a prototype, so I have not yet tested it cross-platform.  
-(So far it works on win10, Anki23.12 and Anki2.1.44.)  
-![image](https://github.com/shigeyukey/AnkiArcade/assets/124401518/aca2a34f-a125-4bf9-9563-23b3b7f5977b)
-
 ## Contact
 
 1. [Patreon Page : Shigeyuki](https://www.patreon.com/Shigeyuki)
