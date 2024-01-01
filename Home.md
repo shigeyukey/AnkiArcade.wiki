@@ -23,6 +23,7 @@ if you [become a Patreon](https://www.patreon.com/Shigeyuki), you will get early
 1. Fixed bug with background image in settings screen on older Mac devices<br>
 
 **[ AnkiArcade.1.5.5 ]** The targeting reticle has been enhanced to display colors based on card status.(relearn-red, review-green, mature review-dark green, new-blue, learning-light blue, leech-purple, question(hide)-orange)<br>
+
 **[ AnkiArcade.1.5.4 ]** Fix version.<br>
 
 **[ AnkiArcade.1.5.3 ]** Discontinued due to a small bug on Mac.<br>
