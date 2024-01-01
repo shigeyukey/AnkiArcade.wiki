@@ -16,6 +16,18 @@ if you [become a Patreon](https://www.patreon.com/Shigeyuki), you will get early
 
 ## Update info
 
+**[ (New!) AnkiArcade.1.5.6 ]** 112MB<br>
+1. Adjusted for issue with progress bar not displaying on startup on some devices<br>
+1. Added option to reduce number of mini-zombies on home screen (theme tab)<br>
+1. Added option to show crosshair color when asked (theme tab, default ON)<br>
+1. Fixed bug with background image in settings screen on older Mac devices<br>
+
+**[ AnkiArcade.1.5.5 ]** The targeting reticle has been enhanced to display colors based on card status.(relearn-red, review-green, mature review-dark green, new-blue, learning-light blue, leech-purple, question(hide)-orange)<br>
+**[ AnkiArcade.1.5.4 ]** Fix version.<br>
+
+**[ AnkiArcade.1.5.3 ]** Discontinued due to a small bug on Mac.<br>
+
+
 When Anki is launched, it preloads, because zombie animations need to play smoothly.  
 It consumes about 1Gb of memory and the file size is about 110MB.   
 This add-on is a prototype, so I have not yet tested it cross-platform.  
