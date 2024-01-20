@@ -7,26 +7,12 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
 This is a prototype add-on that I personally developed for the [open source flashcard app Anki.](https://apps.ankiweb.net/)<br>
 if you [become a Patreon](https://www.patreon.com/Shigeyuki), you will get early access to Prototype.(It's not related to the official Anki)<br> 
 
-* ### [ [ Latest Version ]  Download Page(Patreon)](https://www.patreon.com/posts/resident-anki-vs-95432413)
+* ### [ [ Latest Version ]  Download Page(Patreon)](https://www.patreon.com/posts/anki-terminator-96847746?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
 * Youtube
     * [[  Anki Knights & Doragons ]](https://youtu.be/wYUzx3xKqq8)
     * [[ CatGirl & Sushi ]](https://youtu.be/oX0IClAFTxA)
     * [[ Little Ankimares & How to use ]](https://youtu.be/YvsdcOj6uxA)
-
-## Update info
-
-**[ (New!) AnkiArcade.1.5.6 ]** 112MB<br>
-1. Adjusted for issue with progress bar not displaying on startup on some devices<br>
-1. Added option to reduce number of mini-zombies on home screen (theme tab)<br>
-1. Added option to show crosshair color when asked (theme tab, default ON)<br>
-1. Fixed bug with background image in settings screen on older Mac devices<br>
-
-**[ AnkiArcade.1.5.5 ]** The targeting reticle has been enhanced to display colors based on card status.(relearn-red, review-green, mature review-dark green, new-blue, learning-light blue, leech-purple, question(hide)-orange)<br>
-
-**[ AnkiArcade.1.5.4 ]** Fix version.<br>
-
-**[ AnkiArcade.1.5.3 ]** Discontinued due to a small bug on Mac.<br>
 
 
 ## Contact
