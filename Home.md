@@ -9,6 +9,8 @@ if you [become a Patreon](https://www.patreon.com/Shigeyuki), you will get early
 
 * ### [ [ Latest Version ]  Download Page(Patreon)](https://www.patreon.com/posts/anki-terminator-96847746?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
+* ### [ AnkiArcade Themes ](https://github.com/shigeyukey/AnkiArcade/wiki/01.-AnkiArcade-Themes)
+
 * Youtube
     * [[  Anki Knights & Doragons ]](https://youtu.be/wYUzx3xKqq8)
     * [[ CatGirl & Sushi ]](https://youtu.be/oX0IClAFTxA)
