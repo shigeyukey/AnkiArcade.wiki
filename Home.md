@@ -7,8 +7,9 @@ AnkiArcade is an add-on with multiple mini games, progress bar, pomodoro timer, 
 This is a prototype add-on that I personally developed for the [open source flashcard app Anki.](https://apps.ankiweb.net/)<br>
 if you [become a Patreon](https://www.patreon.com/Shigeyuki), you will get early access to Prototype.(It's not related to the official Anki)<br> 
 
-* ### [ [ Latest Version ]  Download Page(Patreon)](https://www.patreon.com/posts/ankiarcade-1-7-0-101482750?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+* ### [ [ Latest Version v1.7.0 ]  Download Page(Patreon)](https://www.patreon.com/posts/ankiarcade-1-7-0-101482750?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
 
+* Youtube<br>
 [![_thumbnail_Medley_youtube](https://github.com/shigeyukey/AnkiArcade/assets/124401518/39d0fdea-5a08-430f-9cf5-00cccbdbb3e1)](https://www.youtube.com/watch?v=t50NZagCsYk)
 
 * ### [ AnkiArcade Themes ](https://github.com/shigeyukey/AnkiArcade/wiki/01.-AnkiArcade-Themes)
